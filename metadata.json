@@ -1,0 +1,6 @@
+{
+  "name": "MEP Engineering",
+  "description": "Sustainable MEP Engineering consultancy, Solar System division, Electrical, Mechanical, Fire Safety, Audit, and Testing services in Dhaka, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
