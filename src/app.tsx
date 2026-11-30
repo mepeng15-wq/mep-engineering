@@ -4,7 +4,7 @@
  */pages/Homepage
 
 import { useCallback, useEffect, useState } from 'react';
-import { COMPANY_INFO, DIVISIONS, RoutePath } from './data/mepData';
+import { HomePage } from './pages/Homepage';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
