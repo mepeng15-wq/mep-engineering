@@ -1,0 +1,1 @@
+`export const mepData = { companyName: "MEP Engineering", divisions: [ { name: "Mechanical", description: "HVAC systems design and implementation." }, { name: "Electrical", description: "Power distribution and lighting solutions." } ], projects: [ { title: "Commercial Tower", location: "Downtown", year: 2015 } ] }; export default mepData;`
